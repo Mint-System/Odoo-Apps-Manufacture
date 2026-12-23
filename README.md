@@ -13,5 +13,5 @@ git clone git@github.com:Mint-System/Odoo-Apps-Manufacture.git ./addons/manufact
 ## Available modules
 
 | Module | Summary |
-| ------ | ------- |
-|        |         |
+| --- | --- |
+| [mrp_production_merge_pickings](mrp_production_merge_pickings) |         Merge pickings of arbitrary manufacturing orders. |
